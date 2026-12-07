@@ -1,0 +1,21 @@
+{
+  "pair_id": "aggarwal-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models",
+    "authors": "Ming Jin, Shiyu Wang, Lintao Ma, Zhixuan Chu, James Y. Zhang, Xiaoming Shi, Pin-Yu Chen, Yuxuan Liang, Yuan-Fang Li, Shirui Pan, and Qingsong Wen",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2310.01728"
+  },
+  "paper_b": {
+    "title": "Are Language Models Actually Useful for Time Series Forecasting?",
+    "authors": "Mingtian Tan, Mike A. Merrill, Vinayak Gupta, Tim Althoff, and Thomas Hartvigsen",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2406.16964"
+  },
+  "conflicting_claim": "The pretrained language-model backbone in Time-LLM contributes to its numerical forecasting performance on the evaluated benchmarks.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Sections 4.4–4.5 and Table 6, rows A.1 and A.2. On 96-step ETTm1 forecasting, mean squared error (MSE) was 0.272 with full Llama-7B and 0.297 with only eight layers. The comparison changes the backbone's depth.",
+  "evidence_b": "Section 4.1, Table 3, Time-LLM block. Removing the language model from Tan et al.'s reproduction brought average ETTm1 MSE from 0.356 to 0.350 and ETTh1 mean absolute error from 0.432 to 0.419. Some rows went the other way: Electricity mean absolute error rose from 0.259 to 0.269.",
+  "explanation": "Jin et al. linked their results to what the pretrained model could transfer from language. Tan et al. tested that contribution by taking the backbone out of their reproduction. Removing it improved the ETT examples and hurt some other datasets, so the test found no consistent forecasting advantage from the backbone."
+}

@@ -1,0 +1,10 @@
+Return one JSON object with exactly three keys. Put the disputed scientific claim in "conflicting_claim". Put one of the categories below in "conflict_type". Explain the disagreement in two to four sentences in "explanation".
+Answer from the supplied abstracts without calling any tools.
+
+Categories
+- contradictory_results: opposing empirical conclusions about the same question
+- methodological_disagreement: different tests, data or analytical procedures drive different conclusions
+- replication_failure: an attempt to repeat an earlier finding does not reproduce it
+- definition_scope_mismatch: different definitions, populations or conditions limit the comparison
+- effect_size_disagreement: effects in the same direction but of very different magnitude
+- outdated_information: newer evidence supersedes an earlier claim

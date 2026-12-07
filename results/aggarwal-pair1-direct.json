@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Dogs selectively imitate an unusual action based on whether the demonstrator had a reason to use it.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A found that dogs copied the demonstrator’s unusual paw action on the first trial only when her mouth was free, and interpreted this as inferential selective imitation. Paper B added a control condition, failed to reproduce the result, and suggested that distraction could explain the original pattern. In a second experiment, dogs used an unusual leg cue to find food regardless of whether the demonstrator’s hands were occupied."
+}

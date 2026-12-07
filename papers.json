@@ -1,0 +1,57 @@
+{
+  "aggarwal-pair1": {
+    "paper_a": {
+      "file": "range.pdf",
+      "url": "https://www.jennifervonk.com/uploads/7/7/3/2/7732985/range_et_al._2007.pdf",
+      "sha256": "620d951e4b6031ebc59fb0b4954352091cbf2d731802888e62c6c5fd6c13c088",
+      "page": 1,
+      "start": "\nSummary\n",
+      "end": "\nResults\n"
+    },
+    "paper_b": {
+      "file": "kaminski.pdf",
+      "url": "https://bpb-us-w2.wpmucdn.com/about.illinoisstate.edu/dist/6/45/files/2020/09/Do_dogs_distinguish_rational_from_irrati.pdf",
+      "sha256": "7022eeaa46e57e6ff5b2e7da4e7aa87271cb5ede4e3c59829ffc02ff96fb81cb",
+      "page": 1,
+      "start_before": "Range et al. (2007, Current Biology, 17, 868",
+      "end": "\n/C211 2010"
+    }
+  },
+  "aggarwal-pair2": {
+    "paper_a": {
+      "file": "anglada.pdf",
+      "url": "https://uhra.herts.ac.uk/id/eprint/5664/2/slu076.pdf",
+      "sha256": "3eed45ba2afd5b3068894901c3d434b14bbd14847d5e3da7ed5f9307ac9c8238",
+      "page": 2,
+      "start": "\nABSTRACT\n",
+      "end": "\nKey words:"
+    },
+    "paper_b": {
+      "file": "bortle.pdf",
+      "url": "https://arxiv.org/pdf/2103.02709v1",
+      "sha256": "33b1c83b14a50cc7268b05662df72823a28b30303136dc8f43d225c2c5caab4e",
+      "page": 1,
+      "start": "\nABSTRACT\n",
+      "end": "\nKeywords:"
+    }
+  },
+  "aggarwal-pair3": {
+    "paper_a": {
+      "file": "jin.pdf",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/680b2a8135b9c71278a09cafb605869e-Paper-Conference.pdf",
+      "sha256": "610558551b786c34ce09abab08422dc1f0394930aa7ea4d29797b04d3afb7fda",
+      "page": 1,
+      "start": "\nABSTRACT\n",
+      "end": "\n1 I NTRODUCTION"
+    },
+    "paper_b": {
+      "file": "tan.pdf",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/6ed5bf446f59e2c6646d23058c86424b-Paper-Conference.pdf",
+      "sha256": "3a989e2458cc98463bc84ee3aedd838f4363ce2b05d610166effe82c9f2c08e2",
+      "page": 1,
+      "start": "\nAbstract\n",
+      "end": "\n1 Introduction",
+      "remove_footnote_marker": true
+    }
+  }
+}

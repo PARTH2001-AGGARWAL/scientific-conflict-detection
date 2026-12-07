@@ -1,0 +1,4 @@
+.papers/
+rerun/
+__pycache__/
+.venv/

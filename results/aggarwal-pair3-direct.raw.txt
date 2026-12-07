@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether a pretrained LLM backbone improves time series forecasting, including in few-shot settings.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A reports that the full Time-LLM framework outperforms specialized forecasting models and performs well in few-shot settings. Paper B uses ablations to isolate the LLM's contribution and finds that removing or replacing it preserves or often improves forecasting accuracy, with no few-shot benefit from pretraining. The studies therefore address different comparisons: the performance of the full framework and the added value of its LLM component."
+}

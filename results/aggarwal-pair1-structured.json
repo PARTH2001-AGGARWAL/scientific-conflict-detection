@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Dogs selectively imitate an unusual action because they infer whether the demonstrator had a reason to use it.",
+  "conflict_type": "replication_failure",
+  "explanation": "Both papers ask whether dogs distinguish between justified and unjustified uses of an unusual action. In Paper A’s rod-pulling task, dogs copied the demonstrator’s paw action on the first trial only when her mouth was free, which the authors interpreted as inferential selective imitation. Paper B failed to reproduce that pattern after adding a control and proposed distraction as an alternative explanation, but its abstract does not describe the added control. In a separate food-location task, dogs succeeded whether or not the demonstrator’s hands were occupied when she signaled with her leg, which the authors interpreted as dogs tracking human behavior without distinguishing rational from irrational actions."
+}

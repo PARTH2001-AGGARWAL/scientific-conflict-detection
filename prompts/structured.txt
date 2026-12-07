@@ -1,0 +1,3 @@
+Identify the main scientific disagreement between Paper A and Paper B. Use only the abstracts provided.
+
+First identify the shared question and each paper's answer. Compare the experimental setup or analysis, and distinguish what each paper observed from how its authors interpreted the observation. State the disputed claim specifically and explain the methodological reason for the disagreement if the abstracts support one. If a necessary detail is missing, acknowledge the gap rather than guessing. Classify the primary disagreement, then give only the final JSON.

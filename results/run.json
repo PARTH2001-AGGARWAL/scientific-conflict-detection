@@ -1,0 +1,121 @@
+{
+  "model_id": "gpt-6.2-sol",
+  "runtime_build": "codex-cli 0.174.0-alpha.17",
+  "settings": {
+    "reasoning_effort": "low",
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "conflicting_claim": {
+          "type": "string"
+        },
+        "conflict_type": {
+          "type": "string",
+          "enum": [
+            "contradictory_results",
+            "methodological_disagreement",
+            "replication_failure",
+            "definition_scope_mismatch",
+            "effect_size_disagreement",
+            "outdated_information"
+          ]
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "conflicting_claim",
+        "conflict_type",
+        "explanation"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "runs": [
+    {
+      "pair_id": "aggarwal-pair1",
+      "strategy": "direct",
+      "abstract_block_sha256": "7d7eaf733fe84993c91d2628337a509eb5a3432c36d9c10d30a72b1e450d0283",
+      "prompt_sha256": "53fcbfffe16afb4646142f21351e03da0441214172fc1b6e49ec3d74a7d1e288",
+      "usage": {
+        "input_tokens": 17630,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 136,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    },
+    {
+      "pair_id": "aggarwal-pair1",
+      "strategy": "structured",
+      "abstract_block_sha256": "7d7eaf733fe84993c91d2628337a509eb5a3432c36d9c10d30a72b1e450d0283",
+      "prompt_sha256": "f1307ca9480d75bd271bea97bf87bb7111dc94fbb1b7e46c5f2b144c4599fff9",
+      "usage": {
+        "input_tokens": 17706,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    },
+    {
+      "pair_id": "aggarwal-pair2",
+      "strategy": "direct",
+      "abstract_block_sha256": "036879bffa5067da814a624d89455f5248036bd0d1052eab9c6301de700db581",
+      "prompt_sha256": "819848a1b6306c93f7f30838d76254e6ff821ab62fbc43faa733d8865c6ca27d",
+      "usage": {
+        "input_tokens": 17796,
+        "cached_input_tokens": 16256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 136,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    },
+    {
+      "pair_id": "aggarwal-pair2",
+      "strategy": "structured",
+      "abstract_block_sha256": "036879bffa5067da814a624d89455f5248036bd0d1052eab9c6301de700db581",
+      "prompt_sha256": "7b761b8e84797d578a41aa786f0b60babecf89617528df00747ee5d5e2b76555",
+      "usage": {
+        "input_tokens": 17872,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 193,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    },
+    {
+      "pair_id": "aggarwal-pair3",
+      "strategy": "direct",
+      "abstract_block_sha256": "ddc84adcbe42c06f1d3d87f7c57282be8249a6fd1da0981ad137ad156fbd9fa6",
+      "prompt_sha256": "c219239ee4a91afa7241c6cc467e9f43a4d5a21089bd1226226a4564be5fd94a",
+      "usage": {
+        "input_tokens": 17657,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 137,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    },
+    {
+      "pair_id": "aggarwal-pair3",
+      "strategy": "structured",
+      "abstract_block_sha256": "ddc84adcbe42c06f1d3d87f7c57282be8249a6fd1da0981ad137ad156fbd9fa6",
+      "prompt_sha256": "676c3a70a3738f719df055c03047a1a818550fb1ab0c3fc47c235ae1bdb337de",
+      "usage": {
+        "input_tokens": 17733,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 206,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed_without_tools"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Do the 48- and 120-day radial-velocity signals of Kapteyn’s star come from two orbiting super-Earths or from the star’s rotation and activity?",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A used likelihood periodograms and Bayesian analysis of Doppler measurements from HARPS, HIRES, and PFS, detected both periods, and found no significant correlations with the activity variations it identified, leading the authors to favor two planets. Paper B jointly modeled radial velocity and Hα with a quasi-periodic Gaussian process that required a shared period and correlation timescale, inferred a 125-day rotation period, and found no significant periodicity in the residual velocities. The authors interpreted both reported signals as activity artifacts, and the abstracts leave open whether the two analyses used identical radial-velocity datasets."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "A frozen pretrained LLM backbone contributes to the forecasting gains of an LLM-based time series model, including in few-shot settings.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Both papers ask whether pretrained LLMs help forecast time series. Paper A reports that the full Time-LLM system, which uses text prototypes and prompts with a frozen LLM, outperforms specialized forecasters and performs well in few-shot and zero-shot settings. Its design aims to exploit the LLM’s reasoning, but the reported comparisons measure the full system’s performance. Paper B uses ablations to isolate the LLM’s contribution and reports that removing or replacing it preserves or improves accuracy and that pretraining and the LLM offer no advantage in the reported comparisons and few-shot tests, respectively. Paper B’s abstract leaves unclear whether those tests included Time-LLM under the same conditions as Paper A."
+}

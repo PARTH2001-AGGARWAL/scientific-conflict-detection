@@ -1,0 +1,21 @@
+{
+  "pair_id": "aggarwal-pair2",
+  "domain": "astronomy",
+  "paper_a": {
+    "title": "Two planets around Kapteyn’s star: a cold and a temperate super-Earth orbiting the nearest halo red dwarf",
+    "authors": "G. Anglada-Escudé, P. Arriagada, M. Tuomi, M. Zechmeister, J. S. Jenkins, A. Ofir, S. Dreizler, E. Gerlach, C. J. Marvin, A. Reiners, S. V. Jeffers, R. Paul Butler, S. S. Vogt, P. J. Amado, C. Rodríguez-López, Z. M. Berdiñas, J. Morin, J. D. Crane, S. A. Shectman, I. B. Thompson, M. Díaz, E. Rivera, L. F. Sarmiento, and H. R. A. Jones",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1093/mnrasl/slu076"
+  },
+  "paper_b": {
+    "title": "A Gaussian Process Regression Reveals No Evidence for Planets Orbiting Kapteyn’s Star",
+    "authors": "Anna Bortle, Hallie Fausey, Jinbiao Ji, Sarah Dodson-Robinson, Victor Ramirez Delgado, and John Gizis",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.3847/1538-3881/abec89"
+  },
+  "conflicting_claim": "The approximately 48.6-day and 121.5-day radial-velocity signals of Kapteyn’s star provide evidence for two orbiting super-Earths.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 5, Table 2 and Figure 1. The combined radial-velocity fit gave periods of 48.616 and 121.54 days. The activity indicators did not show a significant match to these periods, so the authors favored two planetary orbits.",
+  "evidence_b": "Sections 3.3–3.4 and Figure 10 (arXiv PDF). A joint quasi-periodic Gaussian process for radial velocity and Hα gave a stellar rotation period of about 125 days. After accounting for rotation, neither proposed planet period produced a significant peak. The residual periodogram peaks all had false-alarm probabilities above 10%.",
+  "explanation": "The original paper read the two Doppler periods as signs of planets. The reanalysis links the radial-velocity measurements to an Hα measure of stellar activity and finds that the proposed orbit periods do not survive the rotation fit. The 112 measurements over roughly ten years weaken the planetary interpretation of these two signals while leaving open the possibility of other planets."
+}

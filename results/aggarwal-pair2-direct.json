@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The 48- and 120-day radial-velocity signals of Kapteyn’s star are caused by two orbiting super-Earths.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A found no significant correlations between stellar activity and radial velocity on the relevant timescales and interpreted the two signals as evidence for planets. Paper B jointly modeled radial velocity and Hα activity with a quasi-periodic Gaussian process, found no significant periodic signals after accounting for rotation, and concluded that both signals were artifacts of stellar rotation and activity."
+}

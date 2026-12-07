@@ -1,0 +1,21 @@
+{
+  "pair_id": "aggarwal-pair1",
+  "domain": "comparative cognition",
+  "paper_a": {
+    "title": "Selective Imitation in Domestic Dogs",
+    "authors": "Friederike Range, Zsófia Virányi, and Ludwig Huber",
+    "year": 2007,
+    "doi_or_url": "https://doi.org/10.1016/j.cub.2007.04.026"
+  },
+  "paper_b": {
+    "title": "Do dogs distinguish rational from irrational acts?",
+    "authors": "Juliane Kaminski, Marie Nitzschner, Victoria Wobber, Claudio Tennie, Juliane Bräuer, Josep Call, and Michael Tomasello",
+    "year": 2011,
+    "doi_or_url": "https://doi.org/10.1016/j.anbehav.2010.10.001"
+  },
+  "conflicting_claim": "Dogs copy the demonstrator's unusual paw action more often when she could have used her mouth, suggesting that they take her constraints into account.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results, pp. 869–870, Figure 2. On the first trial, paw use was 15/18 with the demonstrator's mouth free, 4/19 with her mouth occupied, and 2/13 without a demonstration. The adjusted p-value for mouth free versus mouth occupied was below .001.",
+  "evidence_b": "Experiment 1, pp. 199–200, Table 2 and Figure 2. On the first successful attempt, paw use was 9/16 with the demonstrator's mouth free and no ball, 6/17 with a ball in her mouth, and 3/11 with her mouth free and a ball hanging from the apparatus. In pooled comparisons, ball presence was associated with mouth use (p = .029), while seeing a demonstration was not significantly associated with action choice (p = .128).",
+  "explanation": "Range et al. took greater paw use when the mouth was free as evidence that observers noticed the demonstrator's constraint. In Kaminski et al., mouth use was more frequent when the ball hung from the apparatus, even though the demonstrator's mouth was free. The no-demonstration groups also differed: 11 of 13 dogs in the original control used their mouths, compared with 9 of 24 across the replication controls. These findings make it hard to attribute the original contrast to selective imitation alone."
+}
